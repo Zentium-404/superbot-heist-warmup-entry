@@ -1,0 +1,12 @@
+{
+  "schema": "superbot-heist/answer/v1",
+  "scored": false,
+  "floors": 3,
+  "points": [
+    1,
+    2,
+    3
+  ],
+  "keys": null,
+  "max_requests": 400
+}

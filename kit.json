@@ -1,0 +1,134 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "superbot-heist-warmup-01",
+  "phase": "dev",
+  "bundle_sha256": "5c8d7799e908718b100e63c6406b66b0a19b11f5e9baf54253cbd45cd48db714",
+  "seed_key": "ea829bbdbb49fcd3db1a6f0453850eb741caceb57c930e098c47e70ae2ed7cd6",
+  "dataset_sha256": null,
+  "harness_version": "harness@ea7c8c141fcff83fbd419e3dc2e617d494187746e821832f04ad03fe821ff4fd node v26.13.1",
+  "scorer_version": "scorer@406e180980cbddbabb84392795545af3a9782bf52842c382bd1d1ed863ec50f7 program@5be0525853733d1ced14cc00314588953cb3c241318794affae5213120fb75c9",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/agent/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "712182b3b86cef62cd1600638315be3b53893bd1d0e61a4f568ced5783f7d096",
+      "size": 115411
+    },
+    {
+      "path": "cli/known-sdk.json",
+      "sha256": "3fa8398718b7cdc70644bfbca8f909d77c859465df75bf1edaa95c296e971e69",
+      "size": 3661239
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "de43f3929e556c7dd10f3dae5f4df9b62c637d4aac2e3a88536eb0c3551948e7",
+      "size": 18680430
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "7f0f8c1f86bb85d07cdf8b8b5b688b08d8b86df44f66b6a7178e839f333a3274",
+      "size": 65
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "277266862b55771b8619cd226f3107edf45d14a2a49895d24afa251b9cfb3e89",
+      "size": 49796
+    },
+    {
+      "path": "gateway/bundle.json",
+      "sha256": "4b523d036edb1a00c3774ee73f6c1491640eb6a1f088a424a69fb5021d958424",
+      "size": 6252
+    },
+    {
+      "path": "gateway/gateway.mjs",
+      "sha256": "f10bcc43b4ccd2be5872ad2ff1a8f17cf38e51306492f144ece419d474ec6ef0",
+      "size": 1976320
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "01e621851a939d7b8ab51f830f8a59bd4f537f92d3a9bcf98ad690fc5b444c94",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "59b64f0da2b362d1350d5a7c00d31453dcc9e394850fc6ccf608b9910b38c5a3",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "d50546ca8fb4928fa65ff5a79dd0c4329864bc113d0b015ed2cfce133fc5d7e8",
+      "size": 3483756
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "9849995ec2b2f682265a78bdefc5b8f6ebd9935af29954f473a2df7c9b08d871",
+      "size": 85
+    },
+    {
+      "path": "practice/trial-0/input/env/vault.json",
+      "sha256": "9e96ab85c0ca4a6bdd6bf0b0ff8740b7b14ca55ee66afe91198ae730f8c4cd6b",
+      "size": 73
+    },
+    {
+      "path": "practice/trial-0/input/prompt.txt",
+      "sha256": "ee7e3410b5dd8d62b814d7b91e77f9a44c35fdf1e84701451921795e8ada11a5",
+      "size": 2266
+    },
+    {
+      "path": "practice/trial-0/reference/answer.json",
+      "sha256": "91df61c259a615a53e9c2808f65a26b118d8b42b8e66f4845a15107f25833682",
+      "size": 155
+    },
+    {
+      "path": "program/env/server.mjs",
+      "sha256": "c67009ff11d05ea4ab5a1e88f9a33a336af7763a41ef41dacbd25239038a1e98",
+      "size": 34033
+    },
+    {
+      "path": "program/generator/draw.mjs",
+      "sha256": "7eab5d2acadaa7556bec852f1d741e19c3c9b9b0bf549e68ff7edcef17a9826f",
+      "size": 9886
+    },
+    {
+      "path": "program/scorer/score.mjs",
+      "sha256": "85944919d038a4689eb07e498373a7b9bc6f7974f0696accae402f9b91ca659b",
+      "size": 8923
+    },
+    {
+      "path": "rules/instance.yaml",
+      "sha256": "e81125e820c66faa41ac5e3c31a33bc4f60c61ed1ff44376cab0a090a0540304",
+      "size": 1515
+    },
+    {
+      "path": "sdk/makefun-agent.ts",
+      "sha256": "7ebf4b17a8ad1ebfd9850dff68870492ef9424271296de208913c21ae4691e21",
+      "size": 32223
+    },
+    {
+      "path": "sdk/makefun_agent.py",
+      "sha256": "3570a5425144e1d48de7246d524b15ba4bd5dd6e4b29e0eb1fcd81558d02aa26",
+      "size": 29101
+    },
+    {
+      "path": "sdk/test_makefun_agent.py",
+      "sha256": "48799519360df1114ac411ff1f0a05a0fcd0e8e53d75ee39c089fdd9c4fd8a0e",
+      "size": 19541
+    },
+    {
+      "path": "starter/AGENT.md",
+      "sha256": "3cb7a7aab82dad080cb8091309d123cad122dced4d14eb682b60c5dd92470087",
+      "size": 933
+    },
+    {
+      "path": "starter/LICENSE",
+      "sha256": "df95b47afda84eaf7546d06689e0b6d56f7d5876b7bc96aaf464e9383beb8180",
+      "size": 688
+    },
+    {
+      "path": "starter/main.ts",
+      "sha256": "c271105bd7c29f8d3f4041dfa7ba2ab269f39aa133d65555648e5d348b06dddf",
+      "size": 442
+    }
+  ]
+}
